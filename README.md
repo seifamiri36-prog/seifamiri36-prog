@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
-  <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Certificates-10-7B5CFF?style=for-the-badge"/></a>
+  <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Certificates-9-7B5CFF?style=for-the-badge"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-28C840?style=for-the-badge"/>
 </p>
 
