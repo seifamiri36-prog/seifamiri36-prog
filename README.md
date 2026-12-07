@@ -46,10 +46,8 @@ Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und ei
 **Der passende Weg statt des längsten.**
 Bei alten NAV-Versionen führt der Standardpfad über mehrere Zwischenversionen. Wo es fachlich sinnvoll ist, konvertiere ich stattdessen C/AL → AL, setze Anpassungen sauber neu auf und migriere die Daten direkt in die Zielversion. Das bedeutet weniger Zwischenschritte und damit weniger Fehlerquellen.
 
-**KI als Pair-Programmer – nach meinen Regeln.**
-Ich entwickle gemeinsam mit KI: Analyse, Konvertierung und der Code selbst entstehen im Zusammenspiel. Damit dabei kein 08/15-Code herauskommt, arbeitet die KI nach Regeln, die ich selbst aufgebaut habe:
-**254 destillierte AL-Muster**, eine **korrigierte AL-Guideline** und das Nachschlagen der **BC-Standardobjekte**, öffentlich in [claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills).
-Das Ergebnis ist Code, der den Microsoft-Konventionen folgt und über tausende Objekte hinweg konsistent bleibt, also wie aus einem Guss. Die gewonnene Zeit fließt in Tests, Abgleich und Abnahme. Die Verantwortung für jede Zeile bleibt bei mir.
+**Sauberer Code als Standard.**
+Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennung, nachvollziehbare Struktur. Dadurch bleibt der Code über tausende Objekte hinweg einheitlich, wie aus einem Guss, und das nächste Team findet sich sofort zurecht. Meine Sammlung aus **254 AL-Mustern** und einer überarbeiteten AL-Guideline ist öffentlich: [claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills).
 
 ### 🧰 Außerdem im Alltag
 
@@ -117,7 +115,6 @@ Das Ergebnis ist Code, der den Microsoft-Konventionen folgt und über tausende O
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
   <img src="https://img.shields.io/badge/MCP-KI%20Anbindung-111111?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Claude-KI%20Entwicklung-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
 </p>
 
 ---
