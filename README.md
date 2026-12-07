@@ -22,13 +22,13 @@ Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht,
 
 ## ⚡ Upgrades & Migrationen
 
-| Von → Nach | Umfang | Status |
-|---|---|---|
-| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration | 🔄 In Umsetzung – Kunde zufrieden |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Live – Kunde zufrieden |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Live – Kunde zufrieden |
-| **NAV 2013 → BC 29** | < 1.000 individuelle Objekte · 1:1-Datenübernahme | ✅ |
-| **NAV 2018 → BC 29** | Testmigration inkl. Datenübernahme – alle Tests bestanden | ✅ |
+| Von → Nach | Umfang |
+|---|---|
+| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration |
+| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
+| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
+| **NAV 2013 → BC 29** | < 1.000 individuelle Objekte · 1:1-Datenübernahme |
+| **NAV 2018 → BC 29** | Testmigration inkl. Datenübernahme – alle Tests bestanden |
 
 ---
 
