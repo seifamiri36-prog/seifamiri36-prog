@@ -101,6 +101,9 @@ Mein Ansatz:
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
   <img src="https://img.shields.io/badge/MCP-KI%20Anbindung-111111?style=for-the-badge"/>
@@ -116,6 +119,35 @@ Mein Ansatz:
 | Projekt | Beschreibung |
 |---|---|
 | **[claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills)** | Business-Central-/AL-Skills für Claude Code: Nachschlagen der BC-28-Standardobjekte, 254 destillierte AL-Muster, korrigierte AL-Guideline |
+
+### ☁️ Hausportal – Cloud-Plattform auf Azure
+
+**Multi-Tenant Property Service Platform** für Facility-Service, Hausverwaltungen, Bewohner, Eigentümer und Dienstleister – entstanden als Angebot und lauffähiges Grundgerüst für eine Ausschreibung.
+
+- 📱 Schadensmeldung per Smartphone & **QR-Code**, Ticketnummern, **9-stufiger Status-Prozess**, Fotos, Kommunikation im Vorgang, Benachrichtigungen
+- 🏢 **Mandantenfähig mit White-Label** je Kunde – strikte Trennung über **Azure SQL Row-Level Security**, EF-Filter und Objektrechte
+- ☁️ **Deployment auf Azure Container Apps** (Scale-to-Zero) per `azd up`, Infrastruktur als Code (**Bicep**), Datei-Uploads über **Azure Blob Storage**
+- 🔭 **.NET Aspire** für Orchestrierung, **OpenTelemetry**, Healthchecks und Resilienz
+- 🧪 **82 automatisierte Tests** (xUnit, Testcontainers) – Schwerpunkt Mandantentrennung
+- 📚 Komplettes Angebotspaket: technisches Konzept, Architekturentscheidungen (ADRs), Anforderungsabgleich, Betriebsanleitung & Demo-Drehbuch
+
+<p>
+  <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Aspire-512BD4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Azure%20Container%20Apps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure%20SQL-0078D4?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bicep-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+</p>
+
+### 🌐 Web-Apps & Websites
+
+| Projekt | Was es ist | Stack |
+|---|---|---|
+| **🌹 Loriel** · [Live ansehen](https://loriel-omega.vercel.app) | Online-Shop für einen Blumen- & Geschenkeladen in Wien, zweisprachig DE/EN | Next.js · Tailwind · Prisma · next-intl |
+| **💅 Lashbabes Vienna** | Website für ein Wimpernstudio mit **Online-Terminbuchung** und **Stripe-Zahlung** | Next.js · Stripe |
+| **🚚 Vectrans** · [vectrans.at](https://vectrans.at) | Firmenwebsite für ein Transportunternehmen inkl. SEO, Schema.org & Google Search Console | HTML · CSS · JS |
 
 ### 🔒 Eigene Produkte – in Entwicklung
 
