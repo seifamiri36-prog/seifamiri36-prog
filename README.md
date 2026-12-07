@@ -1,98 +1,100 @@
 <p align="center">
-  <img src="./banner.svg" alt="Seif Amari – Senior Software Entwickler Business Central" width="100%"/>
+  <img src="./banner.svg" alt="Seif Amari – Senior Software Developer Business Central" width="100%"/>
 </p>
+
+<p align="center"><b>🇬🇧 English</b> · <a href="https://github.com/seifamiri36-prog/seifamiri36-prog/blob/main/README.de.md">🇩🇪 Deutsch</a></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://learn.microsoft.com/api/credentials/share/de-de/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
-  <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Zertifikate-10-7B5CFF?style=for-the-badge"/></a>
-  <img src="https://img.shields.io/badge/Offen%20f%C3%BCr-Kooperationen-28C840?style=for-the-badge"/>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
+  <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Certificates-10-7B5CFF?style=for-the-badge"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-28C840?style=for-the-badge"/>
 </p>
 
 ---
 
-## 👋 Über mich
+## 👋 About me
 
-Senior Software Entwickler für **Microsoft Dynamics NAV & Business Central** aus Wien.
+Senior Software Developer for **Microsoft Dynamics NAV & Business Central**, based in Vienna, Austria.
 
-Ich bringe über Jahrzehnte gewachsene NAV-Systeme ins aktuelle **Business Central 29**. Danach sollen sie **wartbar, upgrade-sicher und cloud-fähig** sein.
-Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht, und der Code ist so sauber, dass das nächste Team gern damit weiterarbeitet.
+I move NAV systems that have grown over decades to the current **Business Central 29**, and leave them **maintainable, upgrade-safe and cloud-ready**.
+What I hold myself to: no data lost, no process broken, and code clean enough that the next team is glad to work with it.
 
 ---
 
-## ⚡ Upgrades & Migrationen
+## ⚡ Upgrades & Migrations
 
-| Von → Nach | Umfang |
+| From → To | Scope |
 |---|---|
-| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
-| **NAV 2013 → BC 29** | < 1.000 individuelle Objekte · 1:1-Datenübernahme |
-| **NAV 2018 → BC 29** | Testmigration inkl. Datenübernahme – alle Tests bestanden |
+| **NAV 2009 → BC 29** | ~**4,000** custom objects · customizations dating back to **1997** · incl. test data migration |
+| **NAV 5.00 → BC 29** | **1,000+** custom objects · full data migration |
+| **NAV 5.00 → BC 29** | **1,000+** custom objects · full data migration |
+| **NAV 2013 → BC 29** | < 1,000 custom objects · 1:1 data migration |
+| **NAV 2018 → BC 29** | Test migration incl. data – all tests passed |
 
 ---
 
-## 🧭 Wie ich arbeite
+## 🧭 How I work
 
-**Standard bleibt Standard.**
-Anpassungen werden als **Extensions** umgesetzt, über Events, ohne Eingriffe in den Basiscode. So bleibt das System bei jedem Microsoft-Update upgrade-sicher.
+**Standard stays standard.**
+Customizations are built as **extensions**, event-driven, with no changes to the base application, so the system stays upgrade-safe with every Microsoft release.
 
-**Universal Code von Anfang an.**
-Datei-Zugriffe laufen über einen eigenen **Dateidienst** und nicht über On-Prem-only-APIs. Das Ergebnis ist bereit für die Cloud und Universal-Code-konform.
+**Universal Code from day one.**
+File access goes through a dedicated **file service** instead of on-prem-only APIs. The result is cloud-ready and Universal Code compliant.
 
-**Daten zuerst.**
-Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und eine **Abnahme mit dem Kunden**. Live geht nur, was vorher nachweislich gestimmt hat.
+**Data first.**
+Every go-live is preceded by a **test migration**, **data reconciliation** and **customer sign-off**. Only what has been proven correct goes live.
 
-**Der passende Weg statt des längsten.**
-Bei alten NAV-Versionen führt der Standardpfad über mehrere Zwischenversionen. Wo es fachlich sinnvoll ist, konvertiere ich stattdessen C/AL → AL, setze Anpassungen sauber neu auf und migriere die Daten direkt in die Zielversion. Das bedeutet weniger Zwischenschritte und damit weniger Fehlerquellen.
+**The right path, not the longest one.**
+For legacy NAV versions, the standard upgrade path runs through several intermediate versions. Where it makes sense, I convert C/AL → AL, rebuild customizations cleanly and migrate the data directly into the target version. Fewer steps, fewer sources of error.
 
-**Sauberer Code als Standard.**
-Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennung, nachvollziehbare Struktur. Dadurch bleibt der Code über tausende Objekte hinweg einheitlich, wie aus einem Guss, und das nächste Team findet sich sofort zurecht. Meine Sammlung aus **254 AL-Mustern** und einer überarbeiteten AL-Guideline ist öffentlich: [claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills).
+**Clean code as the norm.**
+I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable structure. That keeps the code uniform across thousands of objects, all of a piece, and the next team finds their way around immediately. My collection of **254 AL patterns** and a revised AL guideline is public: [claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills).
 
-### 🧰 Außerdem im Alltag
+### 🧰 Day-to-day
 
-- 📄 **Reports & Berichtswesen** – RDLC- und Word-Layouts, mehrblättrige Excel-Exporte mit Formeln
-- 🧩 **Extensions** – Dokumentenerfassung, Genehmigungs-Workflows, Schnittstellen, Job-Queue-Prozesse, Berechtigungssätze
-- 🖥️ **Scripting & Betrieb** – PowerShell, BcContainerHelper, BC-Container, Deployments
-- 🔌 **.NET & JavaScript** – C#-Erweiterungen und Control Add-ins
-- 🤖 **KI × ERP** – Claude per **MCP** an Business Central, rollenbasiert abgesichert
+- 📄 **Reports** – RDLC and Word layouts, multi-sheet Excel exports with formulas
+- 🧩 **Extensions** – document capture, approval workflows, interfaces, job queue processes, permission sets
+- 🖥️ **Scripting & operations** – PowerShell, BcContainerHelper, BC containers, deployments
+- 🔌 **.NET & JavaScript** – C# extensions and control add-ins
+- 🤖 **AI × ERP** – Claude connected to Business Central via **MCP**, secured by role
 
-**Module:** Finanzbuchhaltung · Verkauf · Logistik · Personal · Projekte · Dimensionen
+**Modules:** Finance · Sales · Logistics · HR · Projects · Dimensions
 
 ---
 
-## 🏅 Zertifizierungen
+## 🏅 Certifications
 
-| | Zertifizierung | Jahr |
+| | Certification | Year |
 |---|---|---|
-| <img src="https://img.shields.io/badge/-MB--820-00B4D8?style=flat-square&logo=microsoft&logoColor=white"/> | **Microsoft Certified: Dynamics 365 Business Central Developer Associate** · [prüfen](https://learn.microsoft.com/api/credentials/share/de-de/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7) | 2026 |
+| <img src="https://img.shields.io/badge/-MB--820-00B4D8?style=flat-square&logo=microsoft&logoColor=white"/> | **Microsoft Certified: Dynamics 365 Business Central Developer Associate** · [verify](https://learn.microsoft.com/api/credentials/share/en-us/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7) | 2026 |
 | <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | **LPBC 5 · Business Central Solution Designer** | 2023 |
-| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | **LPBC 4 · Business Central AL-Developer** | 2023 |
-| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | **LPBC 3 · Business Central Grundlagen der Entwicklung** | 2023 |
-| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | AL-App-Entwicklung · AL-Programmierung Cookbook · AL-Programmierung Grundkurs | 2023 |
-| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | Report Design mit Business Central · Git & Azure DevOps mit Business Central | 2023 |
+| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | **LPBC 4 · Business Central AL Developer** | 2023 |
+| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | **LPBC 3 · Business Central Development Fundamentals** | 2023 |
+| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | AL App Development · AL Programming Cookbook · AL Programming Basics | 2023 |
+| <img src="https://img.shields.io/badge/-Learn4D365-7B5CFF?style=flat-square"/> | Report Design with Business Central · Git & Azure DevOps with Business Central | 2023 |
 
-🎯 Als Nächstes: **AZ-900** · **MB-800**  ·  👉 [Alle Zertifikate im Wallet](https://www.credential.net/profile/seifamari339241/wallet)
+🎯 Next up: **AZ-900** · **MB-800**  ·  👉 [All certificates in my wallet](https://www.credential.net/profile/seifamari339241/wallet)
 
 ---
 
-## 🛣️ Werdegang
+## 🛣️ Career
 
 ```text
-  🎓  HTL Spengergasse · Medizininformatik ................. 2015 – 2022
-   │      Diplomarbeit: Web-App für den Lebensmitteleinkauf (Angular, Java)
+  🎓  HTL Spengergasse · Medical Informatics .............. 2015 – 2022
+   │      Diploma project: web app for grocery shopping (Angular, Java)
    │
    ├─▶ 🏢  NAVAX Consulting ................................ 2023 – 2024
-   │      AL & C/AL Entwicklung in NAV und Business Central
+   │      AL & C/AL development in NAV and Business Central
    │
    ├─▶ 🏗️  Network Dimensions ............................. 2024
-   │      NAV & BC in der Baubranche
+   │      NAV & BC in the construction industry
    │
    ├─▶ 💼  Standard IT Business Solutions ................... 2025
-   │      Anpassungen & Upgrades NAV / BC
+   │      Customizations & upgrades NAV / BC
    │
-   └─▶ 🚀  Business Data Solutions ......................... seit 2025
-          Senior Software Entwickler · verantwortlich für NAV → BC Upgrades
+   └─▶ 🚀  Business Data Solutions ......................... since 2025
+          Senior Software Developer · responsible for NAV → BC upgrades
 ```
 
 ---
@@ -114,29 +116,29 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-KI%20Anbindung-111111?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCP-AI%20Integration-111111?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🚀 Projekte
+## 🚀 Projects
 
 ### 🌍 Open Source
 
-| Projekt | Beschreibung |
+| Project | Description |
 |---|---|
-| **[claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills)** | Business-Central-/AL-Skills für Claude Code: Nachschlagen der BC-28-Standardobjekte, 254 destillierte AL-Muster, korrigierte AL-Guideline |
+| **[claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills)** | Business Central / AL skills for Claude Code: BC 28 standard object lookup, 254 distilled AL patterns, revised AL guideline |
 
-### ☁️ Hausportal – Cloud-Plattform auf Azure
+### ☁️ Hausportal – cloud platform on Azure
 
-**Multi-Tenant Property Service Platform** für Facility-Service, Hausverwaltungen, Bewohner, Eigentümer und Dienstleister – entstanden als Angebot und lauffähiges Grundgerüst für eine Ausschreibung.
+**Multi-tenant property service platform** for facility services, property managers, residents, owners and service providers – built as a proposal and working foundation for a public tender.
 
-- 📱 Schadensmeldung per Smartphone & **QR-Code**, Ticketnummern, **9-stufiger Status-Prozess**, Fotos, Kommunikation im Vorgang, Benachrichtigungen
-- 🏢 **Mandantenfähig mit White-Label** je Kunde – strikte Trennung über **Azure SQL Row-Level Security**, EF-Filter und Objektrechte
-- ☁️ **Deployment auf Azure Container Apps** (Scale-to-Zero) per `azd up`, Infrastruktur als Code (**Bicep**), Datei-Uploads über **Azure Blob Storage**
-- 🔭 **.NET Aspire** für Orchestrierung, **OpenTelemetry**, Healthchecks und Resilienz
-- 🧪 **82 automatisierte Tests** (xUnit, Testcontainers) – Schwerpunkt Mandantentrennung
-- 📚 Komplettes Angebotspaket: technisches Konzept, Architekturentscheidungen (ADRs), Anforderungsabgleich, Betriebsanleitung & Demo-Drehbuch
+- 📱 Issue reporting via smartphone & **QR code**, ticket numbers, **9-stage status workflow**, photos, in-case messaging, notifications
+- 🏢 **Multi-tenant with white-label** per customer – strict isolation via **Azure SQL row-level security**, EF filters and object permissions
+- ☁️ **Deployed to Azure Container Apps** (scale-to-zero) via `azd up`, infrastructure as code (**Bicep**), file uploads via **Azure Blob Storage**
+- 🔭 **.NET Aspire** for orchestration, **OpenTelemetry**, health checks and resilience
+- 🧪 **82 automated tests** (xUnit, Testcontainers) – focused on tenant isolation
+- 📚 Full proposal package: technical concept, architecture decision records (ADRs), requirements mapping, operations guide & demo script
 
 <p>
   <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -148,27 +150,27 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
 </p>
 
-### 🌐 Web-Apps & Websites
+### 🌐 Web apps & websites
 
-| Projekt | Was es ist | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| **🌹 Loriel** · [Live ansehen](https://loriel-omega.vercel.app) | Online-Shop für einen Blumen- & Geschenkeladen in Wien, zweisprachig DE/EN | Next.js · Tailwind · Prisma · next-intl |
-| **💅 Lashbabes Vienna** | Website für ein Wimpernstudio mit **Online-Terminbuchung** und **Stripe-Zahlung** | Next.js · Stripe |
-| **🚚 Vectrans** · [vectrans.at](https://vectrans.at) | Firmenwebsite für ein Transportunternehmen inkl. SEO, Schema.org & Google Search Console | HTML · CSS · JS |
+| **🌹 Loriel** · [Live demo](https://loriel-omega.vercel.app) | Online shop for a flower & gift store in Vienna, bilingual DE/EN | Next.js · Tailwind · Prisma · next-intl |
+| **💅 Lashbabes Vienna** | Website for a lash studio with **online booking** and **Stripe payments** | Next.js · Stripe |
+| **🚚 Vectrans** · [vectrans.at](https://vectrans.at) | Company website for a transport business incl. SEO, Schema.org & Google Search Console | HTML · CSS · JS |
 
-### 🔒 Eigene Produkte – in Entwicklung
+### 🔒 Own products – in development
 
-Der Code bleibt privat. Wer Interesse hat, kommt auf die Warteliste und erfährt als Erstes, wann es losgeht.
+The code stays private. Interested? Join the waitlist and be the first to know when it launches.
 
-| Produkt | Was es kann | |
+| Product | What it does | |
 |---|---|---|
-| **🏗️ Dirigent Bau** | Branchenlösung für **österreichische Bauunternehmen** in Business Central: ÖNORM-LV-Import, Kalkulation, Aufmaß, Abschlagsrechnung, Deckungs- & Haftrücklass | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20Dirigent%20Bau) |
-| **🧭 BC Lotse** | **Claude per MCP an Business Central** – KI-Zugriff auf Daten und Code, abgesichert über die BC-Berechtigungen jedes Benutzers, gehostet beim Kunden | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20BC%20Lotse) |
-| **📄 ONLV-PDF-Konverter** | **ÖNORM A 2063** (ONLV) ↔ Angebots-/Auftrags-PDF, Auspreisen inklusive – läuft komplett im Browser | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20ONLV-PDF-Konverter) |
+| **🏗️ Dirigent Bau** | Industry solution for **Austrian construction companies** in Business Central: ÖNORM bill-of-quantities import, costing, quantity surveying, progress billing, retentions | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20Dirigent%20Bau) |
+| **🧭 BC Lotse** | **Claude connected to Business Central via MCP** – AI access to data and code, secured by each user's BC permissions, hosted on the customer's own server | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20BC%20Lotse) |
+| **📄 ONLV PDF Converter** | **ÖNORM A 2063** (ONLV) ↔ quote/order PDF, pricing included – runs entirely in the browser | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20ONLV%20PDF%20Converter) |
 
 ---
 
 <p align="center">
-  <b>Ein NAV-Upgrade steht an, oder ihr wollt KI ins ERP bringen? Lass uns reden.</b><br/>
-  👉 <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">E-Mail</a>
+  <b>Planning a NAV upgrade, or want to bring AI into your ERP? Let's talk.</b><br/>
+  👉 <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">Email</a>
 </p>

@@ -21,7 +21,7 @@
   <!-- Left: name -->
   <text x="64" y="112" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Seif Amari</text>
   <rect x="64" y="132" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="64" y="180" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#c9d4f2">Senior Software Entwickler · Business Central</text>
+  <text x="64" y="180" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#c9d4f2">Senior Software Developer · Business Central</text>
   <text x="64" y="218" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#8a97bd">NAV → BC Upgrades  ·  AL Extensions  ·  KI × ERP</text>
 
   <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
