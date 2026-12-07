@@ -46,8 +46,8 @@ Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und ei
 **Der passende Weg statt des längsten.**
 Bei alten NAV-Versionen führt der Standardpfad über mehrere Zwischenversionen. Wo es fachlich sinnvoll ist, konvertiere ich stattdessen C/AL → AL, setze Anpassungen sauber neu auf und migriere die Daten direkt in die Zielversion. Das bedeutet weniger Zwischenschritte und damit weniger Fehlerquellen.
 
-**KI als Werkzeug, nicht als Ersatz.**
-Ein eigener **KI-gestützter Workflow** übernimmt Routinearbeit wie Code-Analyse und Konvertierung. Jede Zeile wird von mir geprüft. Die gewonnene Zeit fließt dorthin, wo sie zählt: in **Tests, Abgleich und Abnahme**.
+**Gezielter KI-Einsatz – mit Kontrolle.**
+Ich setze KI gezielt dort ein, wo sie messbar hilft: bei der Analyse großer Codebestände, bei der Konvertierung und bei der Prüfung auf Fehler. Jedes Ergebnis prüfe ich selbst. Das macht die Arbeit **gründlicher und schneller**, und die gewonnene Zeit fließt in **Tests, Abgleich und Abnahme**.
 
 ### 🧰 Außerdem im Alltag
 
@@ -115,7 +115,7 @@ Ein eigener **KI-gestützter Workflow** übernimmt Routinearbeit wie Code-Analys
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
   <img src="https://img.shields.io/badge/MCP-KI%20Anbindung-111111?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Claude-AI%20Workflow-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude-KI%20Entwicklung-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
 </p>
 
 ---
