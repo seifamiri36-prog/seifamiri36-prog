@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/de-de/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
   <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Zertifikate-10-7B5CFF?style=for-the-badge"/></a>
-  <img src="https://img.shields.io/badge/Open%20for-BC%20Projekte-28C840?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Offen%20f%C3%BCr-Kooperationen-28C840?style=for-the-badge"/>
 </p>
 
 ---
@@ -14,9 +14,9 @@
 ## 👋 Über mich
 
 Senior Software Entwickler für **Microsoft Dynamics NAV & Business Central** aus Wien.
-Ich hole Unternehmen aus jahrzehntealten NAV-Systemen ins aktuelle **Business Central 29** – mit allen Daten, allen Anpassungen und ohne monatelangen Stillstand.
 
-Mein Werkzeugkasten: **AL, C/AL, C#, PowerShell** – und ein eigener **KI-gestützter Entwicklungs-Workflow**, mit dem Upgrades in Tagen statt Monaten durch sind.
+Ich bringe über Jahrzehnte gewachsene NAV-Systeme ins aktuelle **Business Central 29**. Danach sollen sie **wartbar, upgrade-sicher und cloud-fähig** sein.
+Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht, und der Code ist so sauber, dass das nächste Team gern damit weiterarbeitet.
 
 ---
 
@@ -24,22 +24,30 @@ Mein Werkzeugkasten: **AL, C/AL, C#, PowerShell** – und ein eigener **KI-gest�
 
 | Von → Nach | Umfang | Status |
 |---|---|---|
-| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration | 🔄 Läuft – Kunde zufrieden |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Kunde zufrieden |
-| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Kunde zufrieden |
+| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration | 🔄 In Umsetzung – Kunde zufrieden |
+| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Live – Kunde zufrieden |
+| **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme | ✅ Live – Kunde zufrieden |
 | **NAV 2013 → BC 29** | < 1.000 individuelle Objekte · 1:1-Datenübernahme | ✅ |
-| **NAV 2018 → BC 29** | Testmigration in **2 Tagen** – alle Tests grün | ✅ |
+| **NAV 2018 → BC 29** | Testmigration inkl. Datenübernahme – alle Tests bestanden | ✅ |
 
-### 🧭 Offizieller Weg? Nicht immer.
+---
 
-Der Microsoft-Standardpfad führt alte NAV-Versionen über **mehrere Zwischenversionen** – jede mit eigenem Code- und Daten-Upgrade. Bei Systemen mit tausenden Anpassungen heißt das: Monate.
+## 🧭 Wie ich arbeite
 
-Mein Ansatz:
+**Standard bleibt Standard.**
+Anpassungen werden als **Extensions** umgesetzt, über Events, ohne Eingriffe in den Basiscode. So bleibt das System bei jedem Microsoft-Update upgrade-sicher.
 
-- 🔁 **C/AL → AL** konvertieren, Anpassungen sauber als **Extensions** neu aufsetzen
-- 🗄️ **Eigene Datenmigration** direkt in die Zielversion – ohne Umweg über Zwischenversionen, mit Testmigration vor dem Go-live
-- ☁️ **Universal-Code-konform**: Datei-Zugriffe laufen über einen eigenen **Dateidienst** statt über On-Prem-only-APIs – bereit für die Cloud
-- 🧪 Prüfung vor dem Go-live: Testmigration, Abgleich, Abnahme mit dem Kunden
+**Universal Code von Anfang an.**
+Datei-Zugriffe laufen über einen eigenen **Dateidienst** und nicht über On-Prem-only-APIs. Das Ergebnis ist bereit für die Cloud und Universal-Code-konform.
+
+**Daten zuerst.**
+Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und eine **Abnahme mit dem Kunden**. Live geht nur, was vorher nachweislich gestimmt hat.
+
+**Der passende Weg statt des längsten.**
+Bei alten NAV-Versionen führt der Standardpfad über mehrere Zwischenversionen. Wo es fachlich sinnvoll ist, konvertiere ich stattdessen C/AL → AL, setze Anpassungen sauber neu auf und migriere die Daten direkt in die Zielversion. Das bedeutet weniger Zwischenschritte und damit weniger Fehlerquellen.
+
+**KI als Werkzeug, nicht als Ersatz.**
+Ein eigener **KI-gestützter Workflow** übernimmt Routinearbeit wie Code-Analyse und Konvertierung. Jede Zeile wird von mir geprüft. Die gewonnene Zeit fließt dorthin, wo sie zählt: in **Tests, Abgleich und Abnahme**.
 
 ### 🧰 Außerdem im Alltag
 
@@ -161,16 +169,7 @@ Der Code bleibt privat. Wer Interesse hat, kommt auf die Warteliste und erfährt
 
 ---
 
-## 📊 GitHub Stats
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seifamiri36-prog&show_icons=true&count_private=true&hide_border=true&bg_color=0b1020&title_color=00b4d8&icon_color=7b5cff&text_color=c9d4f2"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seifamiri36-prog&layout=compact&hide_border=true&bg_color=0b1020&title_color=00b4d8&text_color=c9d4f2"/>
-</p>
-
----
-
-<p align="center">
-  <b>NAV-Upgrade geplant oder KI im ERP?</b><br/>
+  <b>Ein NAV-Upgrade steht an, oder ihr wollt KI ins ERP bringen? Lass uns reden.</b><br/>
   👉 <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">E-Mail</a>
 </p>
