@@ -54,7 +54,7 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
 ### 🧰 Außerdem im Alltag
 
 - 📄 **Reports & Berichtswesen** – RDLC- und Word-Layouts, mehrblättrige Excel-Exporte mit Formeln
-- 🧩 **Extensions** – Dokumentenerfassung, Genehmigungs-Workflows, Schnittstellen, Job-Queue-Prozesse, Berechtigungssätze
+- 🧩 **Extensions** – eigene Produkte wie **Dirigent Bau** und **BC Lotse**, dazu Schnittstellen, Job-Queue-Prozesse, Berechtigungssätze
 - 🖥️ **Scripting & Betrieb** – PowerShell, BcContainerHelper, BC-Container, Deployments
 - 🔌 **.NET & JavaScript** – C#-Erweiterungen und Control Add-ins
 - 🤖 **KI × ERP** – Claude per **MCP** an Business Central, rollenbasiert abgesichert

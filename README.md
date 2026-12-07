@@ -54,7 +54,7 @@ I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable 
 ### 🧰 Day-to-day
 
 - 📄 **Reports** – RDLC and Word layouts, multi-sheet Excel exports with formulas
-- 🧩 **Extensions** – document capture, approval workflows, interfaces, job queue processes, permission sets
+- 🧩 **Extensions** – own products like **Dirigent Bau** and **BC Lotse**, plus interfaces, job queue processes, permission sets
 - 🖥️ **Scripting & operations** – PowerShell, BcContainerHelper, BC containers, deployments
 - 🔌 **.NET & JavaScript** – C# extensions and control add-ins
 - 🤖 **AI × ERP** – Claude connected to Business Central via **MCP**, secured by role
