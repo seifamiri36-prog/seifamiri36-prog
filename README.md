@@ -46,8 +46,10 @@ Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und ei
 **Der passende Weg statt des längsten.**
 Bei alten NAV-Versionen führt der Standardpfad über mehrere Zwischenversionen. Wo es fachlich sinnvoll ist, konvertiere ich stattdessen C/AL → AL, setze Anpassungen sauber neu auf und migriere die Daten direkt in die Zielversion. Das bedeutet weniger Zwischenschritte und damit weniger Fehlerquellen.
 
-**Gezielter KI-Einsatz – mit Kontrolle.**
-Ich setze KI gezielt dort ein, wo sie messbar hilft: bei der Analyse großer Codebestände, bei der Konvertierung und bei der Prüfung auf Fehler. Jedes Ergebnis prüfe ich selbst. Das macht die Arbeit **gründlicher und schneller**, und die gewonnene Zeit fließt in **Tests, Abgleich und Abnahme**.
+**KI als Pair-Programmer – nach meinen Regeln.**
+Ich entwickle gemeinsam mit KI: Analyse, Konvertierung und der Code selbst entstehen im Zusammenspiel. Damit dabei kein 08/15-Code herauskommt, arbeitet die KI nach Regeln, die ich selbst aufgebaut habe:
+**254 destillierte AL-Muster**, eine **korrigierte AL-Guideline** und das Nachschlagen der **BC-Standardobjekte**, öffentlich in [claude-bc-skills](https://github.com/seifamiri36-prog/claude-bc-skills).
+Das Ergebnis ist Code, der den Microsoft-Konventionen folgt und über tausende Objekte hinweg konsistent bleibt, also wie aus einem Guss. Die gewonnene Zeit fließt in Tests, Abgleich und Abnahme. Die Verantwortung für jede Zeile bleibt bei mir.
 
 ### 🧰 Außerdem im Alltag
 
