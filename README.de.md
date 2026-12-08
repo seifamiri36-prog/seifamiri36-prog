@@ -17,8 +17,8 @@
 
 Senior Software Entwickler für **Microsoft Dynamics NAV & Business Central** aus Wien.
 
-Ich bringe über Jahrzehnte gewachsene NAV-Systeme ins aktuelle **Business Central 29**. Danach sollen sie **wartbar, upgrade-sicher und cloud-fähig** sein.
-Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht, und der Code ist so sauber, dass das nächste Team gern damit weiterarbeitet.
+Mein Schwerpunkt: über Jahrzehnte gewachsene NAV-Systeme ins aktuelle **Business Central 29** zu bringen – **wartbar, upgrade-sicher und cloud-fähig**.
+Mein Anspruch dabei: Keine Daten gehen verloren, kein Prozess bricht, und der Code ist so sauber, dass das nächste Team gern damit weiterarbeitet.
 
 ---
 
@@ -39,8 +39,8 @@ Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht,
 **Standard bleibt Standard.**
 Anpassungen werden als **Extensions** umgesetzt, über Events, ohne Eingriffe in den Basiscode. So bleibt das System bei jedem Microsoft-Update upgrade-sicher.
 
-**Universal Code von Anfang an.**
-Datei-Zugriffe laufen über **cloud-taugliche Muster** statt über On-Prem-only-APIs – bereit für die Cloud und Universal-Code-konform.
+**Cloud-fähig von Anfang an.**
+Datei-Zugriffe laufen über **cloud-taugliche Muster** statt über reine On-Prem-Schnittstellen. Das Ergebnis ist bereit für die Cloud.
 
 **Daten zuerst.**
 Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und eine **Abnahme mit dem Kunden**. Live geht nur, was vorher nachweislich gestimmt hat.
@@ -57,7 +57,6 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
 - 🧩 **Extensions** – eigene Produkte wie **Dirigent Bau** und **BC Lotse**, dazu Schnittstellen, Job-Queue-Prozesse, Berechtigungssätze
 - 🖥️ **Scripting & Betrieb** – PowerShell, BcContainerHelper, BC-Container, Deployments
 - 🔌 **.NET & JavaScript** – C#-Erweiterungen und Control Add-ins
-- 🤖 **KI × ERP** – Claude per **MCP** an Business Central, rollenbasiert abgesichert
 
 **Module:** Finanzbuchhaltung · Verkauf · Logistik · Personal · Projekte · Dimensionen
 
@@ -116,7 +115,6 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-KI%20Anbindung-111111?style=for-the-badge"/>
 </p>
 
 ---
@@ -131,14 +129,14 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
 
 ### ☁️ Hausportal – Cloud-Plattform auf Azure
 
-**Multi-Tenant Property Service Platform** für Facility-Service, Hausverwaltungen, Bewohner, Eigentümer und Dienstleister – entstanden als Angebot und lauffähiges Grundgerüst für eine Ausschreibung.
+**Multi-Tenant Property Service Platform** für Facility-Service, Hausverwaltungen, Bewohner, Eigentümer und Dienstleister – als eigenes Projekt konzipiert und bis zum lauffähigen Stand umgesetzt.
 
 - 📱 Schadensmeldung per Smartphone & **QR-Code**, Ticketnummern, **9-stufiger Status-Prozess**, Fotos, Kommunikation im Vorgang, Benachrichtigungen
 - 🏢 **Mandantenfähig mit White-Label** je Kunde – strikte Trennung über **Azure SQL Row-Level Security**, EF-Filter und Objektrechte
 - ☁️ **Deployment auf Azure Container Apps** (Scale-to-Zero) per `azd up`, Infrastruktur als Code (**Bicep**), Datei-Uploads über **Azure Blob Storage**
 - 🔭 **.NET Aspire** für Orchestrierung, **OpenTelemetry**, Healthchecks und Resilienz
 - 🧪 **82 automatisierte Tests** (xUnit, Testcontainers) – Schwerpunkt Mandantentrennung
-- 📚 Komplettes Angebotspaket: technisches Konzept, Architekturentscheidungen (ADRs), Anforderungsabgleich, Betriebsanleitung & Demo-Drehbuch
+- 📚 Dokumentation: technisches Konzept, Architekturentscheidungen (ADRs), Betriebsanleitung
 
 <p>
   <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -165,11 +163,11 @@ Der Code bleibt privat.
 | Produkt | Was es kann | Status |
 |---|---|---|
 | **🏗️ Dirigent Bau** | Branchenlösung für **österreichische Bauunternehmen** in Business Central: ÖNORM-LV-Import, Kalkulation, Aufmaß, Abschlagsrechnung, Deckungs- & Haftrücklass | In Entwicklung |
-| **🧭 BC Lotse** | **Claude per MCP an Business Central** – KI-Zugriff auf Daten und Code, abgesichert über die BC-Berechtigungen jedes Benutzers, gehostet beim Kunden | In Entwicklung |
+| **🧭 BC Lotse** | Rollenbasierter Zugriff auf Business-Central-Daten, abgesichert über die BC-Berechtigungen jedes Benutzers, betrieben auf dem Server des Kunden | In Entwicklung |
 | **📄 ONLV-PDF-Konverter** | **ÖNORM A 2063** (ONLV) ↔ Angebots-/Auftrags-PDF, Auspreisen inklusive – läuft komplett im Browser | In Entwicklung |
 
 ---
 
 <p align="center">
-  📫 Kontakt: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="https://seifamari.at">seifamari.at</a> · <a href="mailto:kontakt@seifamari.at">kontakt@seifamari.at</a>
+  📫 Profil & Vernetzung: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="https://seifamari.at">seifamari.at</a> · <a href="mailto:kontakt@seifamari.at">kontakt@seifamari.at</a>
 </p>

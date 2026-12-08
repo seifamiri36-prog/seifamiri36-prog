@@ -17,7 +17,7 @@
 
 Senior Software Developer for **Microsoft Dynamics NAV & Business Central**, based in Vienna, Austria.
 
-I move NAV systems that have grown over decades to the current **Business Central 29**, and leave them **maintainable, upgrade-safe and cloud-ready**.
+My focus: moving NAV systems that have grown over decades to the current **Business Central 29** – **maintainable, upgrade-safe and cloud-ready**.
 What I hold myself to: no data lost, no process broken, and code clean enough that the next team is glad to work with it.
 
 ---
@@ -39,8 +39,8 @@ What I hold myself to: no data lost, no process broken, and code clean enough th
 **Standard stays standard.**
 Customizations are built as **extensions**, event-driven, with no changes to the base application, so the system stays upgrade-safe with every Microsoft release.
 
-**Universal Code from day one.**
-File access is built on **cloud-compatible patterns** instead of on-prem-only APIs – ready for the cloud and Universal Code compliant.
+**Cloud-ready from day one.**
+File access is built on **cloud-compatible patterns** instead of on-prem-only interfaces, so the result is ready for the cloud.
 
 **Data first.**
 Every go-live is preceded by a **test migration**, **data reconciliation** and **customer sign-off**. Only what has been proven correct goes live.
@@ -57,7 +57,6 @@ I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable 
 - 🧩 **Extensions** – own products like **Dirigent Bau** and **BC Lotse**, plus interfaces, job queue processes, permission sets
 - 🖥️ **Scripting & operations** – PowerShell, BcContainerHelper, BC containers, deployments
 - 🔌 **.NET & JavaScript** – C# extensions and control add-ins
-- 🤖 **AI × ERP** – Claude connected to Business Central via **MCP**, secured by role
 
 **Modules:** Finance · Sales · Logistics · HR · Projects · Dimensions
 
@@ -116,7 +115,6 @@ I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable 
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/BC%20Container-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MCP-AI%20Integration-111111?style=for-the-badge"/>
 </p>
 
 ---
@@ -131,14 +129,14 @@ I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable 
 
 ### ☁️ Hausportal – cloud platform on Azure
 
-**Multi-tenant property service platform** for facility services, property managers, residents, owners and service providers – built as a proposal and working foundation for a public tender.
+**Multi-tenant property service platform** for facility services, property managers, residents, owners and service providers – designed and built as my own project up to a working state.
 
 - 📱 Issue reporting via smartphone & **QR code**, ticket numbers, **9-stage status workflow**, photos, in-case messaging, notifications
 - 🏢 **Multi-tenant with white-label** per customer – strict isolation via **Azure SQL row-level security**, EF filters and object permissions
 - ☁️ **Deployed to Azure Container Apps** (scale-to-zero) via `azd up`, infrastructure as code (**Bicep**), file uploads via **Azure Blob Storage**
 - 🔭 **.NET Aspire** for orchestration, **OpenTelemetry**, health checks and resilience
 - 🧪 **82 automated tests** (xUnit, Testcontainers) – focused on tenant isolation
-- 📚 Full proposal package: technical concept, architecture decision records (ADRs), requirements mapping, operations guide & demo script
+- 📚 Documentation: technical concept, architecture decision records (ADRs), operations guide
 
 <p>
   <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
@@ -165,11 +163,11 @@ The code stays private.
 | Product | What it does | Status |
 |---|---|---|
 | **🏗️ Dirigent Bau** | Industry solution for **Austrian construction companies** in Business Central: ÖNORM bill-of-quantities import, costing, quantity surveying, progress billing, retentions | In development |
-| **🧭 BC Lotse** | **Claude connected to Business Central via MCP** – AI access to data and code, secured by each user's BC permissions, hosted on the customer's own server | In development |
+| **🧭 BC Lotse** | Role-based access to Business Central data, secured by each user's BC permissions, running on the customer's own server | In development |
 | **📄 ONLV PDF Converter** | **ÖNORM A 2063** (ONLV) ↔ quote/order PDF, pricing included – runs entirely in the browser | In development |
 
 ---
 
 <p align="center">
-  📫 Contact: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="https://seifamari.at">seifamari.at</a> · <a href="mailto:kontakt@seifamari.at">kontakt@seifamari.at</a>
+  📫 Profile & networking: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="https://seifamari.at">seifamari.at</a> · <a href="mailto:kontakt@seifamari.at">kontakt@seifamari.at</a>
 </p>
