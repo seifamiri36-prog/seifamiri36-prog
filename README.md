@@ -39,7 +39,7 @@ What I hold myself to: no data lost, no process broken, and code clean enough th
 Customizations are built as **extensions**, event-driven, with no changes to the base application, so the system stays upgrade-safe with every Microsoft release.
 
 **Universal Code from day one.**
-File access goes through a dedicated **file service** instead of on-prem-only APIs. The result is cloud-ready and Universal Code compliant.
+File access is built on **cloud-compatible patterns** instead of on-prem-only APIs – ready for the cloud and Universal Code compliant.
 
 **Data first.**
 Every go-live is preceded by a **test migration**, **data reconciliation** and **customer sign-off**. Only what has been proven correct goes live.

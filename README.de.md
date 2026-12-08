@@ -39,7 +39,7 @@ Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht,
 Anpassungen werden als **Extensions** umgesetzt, über Events, ohne Eingriffe in den Basiscode. So bleibt das System bei jedem Microsoft-Update upgrade-sicher.
 
 **Universal Code von Anfang an.**
-Datei-Zugriffe laufen über einen eigenen **Dateidienst** und nicht über On-Prem-only-APIs. Das Ergebnis ist bereit für die Cloud und Universal-Code-konform.
+Datei-Zugriffe laufen über **cloud-taugliche Muster** statt über On-Prem-only-APIs – bereit für die Cloud und Universal-Code-konform.
 
 **Daten zuerst.**
 Vor jedem Go-live gibt es eine **Testmigration**, einen **Datenabgleich** und eine **Abnahme mit dem Kunden**. Live geht nur, was vorher nachweislich gestimmt hat.
