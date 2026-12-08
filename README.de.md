@@ -5,6 +5,7 @@
 <p align="center"><a href="https://github.com/seifamiri36-prog">🇬🇧 English</a> · <b>🇩🇪 Deutsch</b></p>
 
 <p align="center">
+  <a href="https://seifamari.at"><img src="https://img.shields.io/badge/Website-seifamari.at-0c4744?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/de-de/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
   <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Zertifikate-9-7B5CFF?style=for-the-badge"/></a>
@@ -170,5 +171,5 @@ Der Code bleibt privat.
 ---
 
 <p align="center">
-  📫 Kontakt: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">E-Mail</a>
+  📫 Kontakt: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="https://seifamari.at">seifamari.at</a> · <a href="mailto:kontakt@seifamari.at">kontakt@seifamari.at</a>
 </p>
