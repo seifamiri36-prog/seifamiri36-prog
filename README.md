@@ -8,7 +8,6 @@
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
   <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Certificates-9-7B5CFF?style=for-the-badge"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-28C840?style=for-the-badge"/>
 </p>
 
 ---
@@ -26,7 +25,7 @@ What I hold myself to: no data lost, no process broken, and code clean enough th
 
 | From → To | Scope |
 |---|---|
-| **NAV 2009 → BC 29** | ~**4,000** custom objects · customizations dating back to **1997** · incl. test data migration |
+| **NAV 2009 → BC 29** | ~**4,000** custom objects · incl. test data migration |
 | **NAV 5.00 → BC 29** | **1,000+** custom objects · full data migration |
 | **NAV 5.00 → BC 29** | **1,000+** custom objects · full data migration |
 | **NAV 2013 → BC 29** | < 1,000 custom objects · 1:1 data migration |
@@ -160,17 +159,16 @@ I follow clear rules: Microsoft's AL guidelines, consistent naming, a traceable 
 
 ### 🔒 Own products – in development
 
-The code stays private. Interested? Join the waitlist and be the first to know when it launches.
+The code stays private.
 
-| Product | What it does | |
+| Product | What it does | Status |
 |---|---|---|
-| **🏗️ Dirigent Bau** | Industry solution for **Austrian construction companies** in Business Central: ÖNORM bill-of-quantities import, costing, quantity surveying, progress billing, retentions | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20Dirigent%20Bau) |
-| **🧭 BC Lotse** | **Claude connected to Business Central via MCP** – AI access to data and code, secured by each user's BC permissions, hosted on the customer's own server | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20BC%20Lotse) |
-| **📄 ONLV PDF Converter** | **ÖNORM A 2063** (ONLV) ↔ quote/order PDF, pricing included – runs entirely in the browser | [📬 Waitlist](mailto:seifamiri36@gmail.com?subject=Waitlist%20ONLV%20PDF%20Converter) |
+| **🏗️ Dirigent Bau** | Industry solution for **Austrian construction companies** in Business Central: ÖNORM bill-of-quantities import, costing, quantity surveying, progress billing, retentions | In development |
+| **🧭 BC Lotse** | **Claude connected to Business Central via MCP** – AI access to data and code, secured by each user's BC permissions, hosted on the customer's own server | In development |
+| **📄 ONLV PDF Converter** | **ÖNORM A 2063** (ONLV) ↔ quote/order PDF, pricing included – runs entirely in the browser | In development |
 
 ---
 
 <p align="center">
-  <b>Planning a NAV upgrade, or want to bring AI into your ERP? Let's talk.</b><br/>
-  👉 <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">Email</a>
+  📫 Contact: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">Email</a>
 </p>

@@ -8,7 +8,6 @@
   <a href="https://www.linkedin.com/in/seif-amari-a5b367285"><img src="https://img.shields.io/badge/LinkedIn-Seif%20Amari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/de-de/SeifAmari-3925/DBEB358D3CDF08ED?sharingId=A010CCA5438F0EB7"><img src="https://img.shields.io/badge/MB--820-Verified-00B4D8?style=for-the-badge&logo=microsoft&logoColor=white"/></a>
   <a href="https://www.credential.net/profile/seifamari339241/wallet"><img src="https://img.shields.io/badge/Zertifikate-9-7B5CFF?style=for-the-badge"/></a>
-  <img src="https://img.shields.io/badge/Offen%20f%C3%BCr-Kooperationen-28C840?style=for-the-badge"/>
 </p>
 
 ---
@@ -26,7 +25,7 @@ Was ich dabei garantieren will: Keine Daten gehen verloren, kein Prozess bricht,
 
 | Von → Nach | Umfang |
 |---|---|
-| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · Anpassungen gewachsen seit **1997** · inkl. Testdatenmigration |
+| **NAV 2009 → BC 29** | ~**4.000** individuelle Objekte · inkl. Testdatenmigration |
 | **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
 | **NAV 5.00 → BC 29** | **1.000+** individuelle Objekte · vollständige Datenübernahme |
 | **NAV 2013 → BC 29** | < 1.000 individuelle Objekte · 1:1-Datenübernahme |
@@ -160,17 +159,16 @@ Ich arbeite nach klaren Regeln: AL-Guidelines von Microsoft, konsistente Benennu
 
 ### 🔒 Eigene Produkte – in Entwicklung
 
-Der Code bleibt privat. Wer Interesse hat, kommt auf die Warteliste und erfährt als Erstes, wann es losgeht.
+Der Code bleibt privat.
 
-| Produkt | Was es kann | |
+| Produkt | Was es kann | Status |
 |---|---|---|
-| **🏗️ Dirigent Bau** | Branchenlösung für **österreichische Bauunternehmen** in Business Central: ÖNORM-LV-Import, Kalkulation, Aufmaß, Abschlagsrechnung, Deckungs- & Haftrücklass | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20Dirigent%20Bau) |
-| **🧭 BC Lotse** | **Claude per MCP an Business Central** – KI-Zugriff auf Daten und Code, abgesichert über die BC-Berechtigungen jedes Benutzers, gehostet beim Kunden | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20BC%20Lotse) |
-| **📄 ONLV-PDF-Konverter** | **ÖNORM A 2063** (ONLV) ↔ Angebots-/Auftrags-PDF, Auspreisen inklusive – läuft komplett im Browser | [📬 Warteliste](mailto:seifamiri36@gmail.com?subject=Warteliste%20ONLV-PDF-Konverter) |
+| **🏗️ Dirigent Bau** | Branchenlösung für **österreichische Bauunternehmen** in Business Central: ÖNORM-LV-Import, Kalkulation, Aufmaß, Abschlagsrechnung, Deckungs- & Haftrücklass | In Entwicklung |
+| **🧭 BC Lotse** | **Claude per MCP an Business Central** – KI-Zugriff auf Daten und Code, abgesichert über die BC-Berechtigungen jedes Benutzers, gehostet beim Kunden | In Entwicklung |
+| **📄 ONLV-PDF-Konverter** | **ÖNORM A 2063** (ONLV) ↔ Angebots-/Auftrags-PDF, Auspreisen inklusive – läuft komplett im Browser | In Entwicklung |
 
 ---
 
 <p align="center">
-  <b>Ein NAV-Upgrade steht an, oder ihr wollt KI ins ERP bringen? Lass uns reden.</b><br/>
-  👉 <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">E-Mail</a>
+  📫 Kontakt: <a href="https://www.linkedin.com/in/seif-amari-a5b367285">LinkedIn</a> · <a href="mailto:seifamiri36@gmail.com">E-Mail</a>
 </p>
